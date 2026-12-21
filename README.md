@@ -8,6 +8,8 @@ and one `golang.org/x/tools` dependency for Go package loading, so it's easy to 
 
 Gotest-labels requires Go 1.26 or newer. The module path is `github.com/maxwu/gotest-labels`; when explicitly imported, the package identifier is `gotest_labels` because Go package names cannot contain hyphens.
 
+See the [six-month roadmap](ROADMAP.md) for plans to preview test selections and verify which tests ran.
+
 ## Quick Start
 
 ### Equip Your Golang Package
